@@ -1,0 +1,117 @@
+[
+  {
+    "id": 1,
+    "name": "Nguyễn Văn A",
+    "username": "vana",
+    "email": "vana@example.com",
+    "address": {
+      "street": "123 Đường Lê Lợi",
+      "suite": "Phòng 101",
+      "city": "Hà Nội",
+      "zipcode": "100000",
+      "geo": {
+        "lat": "21.0285",
+        "lng": "105.8542"
+      }
+    },
+    "phone": "0123-456-789",
+    "website": "vana.com",
+    "company": {
+      "name": "Công ty TNHH ABC",
+      "catchPhrase": "Giải pháp công nghệ thông minh",
+      "bs": "tối ưu hóa quy trình"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Trần Thị B",
+    "username": "thib",
+    "email": "thib@example.com",
+    "address": {
+      "street": "456 Đường Nguyễn Huệ",
+      "suite": "Tầng 2",
+      "city": "Hồ Chí Minh",
+      "zipcode": "700000",
+      "geo": {
+        "lat": "10.7769",
+        "lng": "106.6959"
+      }
+    },
+    "phone": "0987-654-321",
+    "website": "thib.com",
+    "company": {
+      "name": "Công ty TNHH XYZ",
+      "catchPhrase": "Dịch vụ khách hàng tận tâm",
+      "bs": "phát triển bền vững"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Lê Văn C",
+    "username": "vanc",
+    "email": "vanc@example.com",
+    "address": {
+      "street": "789 Đường Trần Hưng Đạo",
+      "suite": "Phòng 202",
+      "city": "Đà Nẵng",
+      "zipcode": "500000",
+      "geo": {
+        "lat": "16.0583",
+        "lng": "108.2210"
+      }
+    },
+    "phone": "0912-345-678",
+    "website": "vanc.com",
+    "company": {
+      "name": "Công ty Cổ phần DEF",
+      "catchPhrase": "Sáng tạo không ngừng",
+      "bs": "đổi mới công nghệ"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Phạm Thị D",
+    "username": "thid",
+    "email": "thid@example.com",
+    "address": {
+      "street": "321 Đường Phan Đình Phùng",
+      "suite": "Tầng 3",
+      "city": "Hải Phòng",
+      "zipcode": "400000",
+      "geo": {
+        "lat": "20.8449",
+        "lng": "106.6882"
+      }
+    },
+    "phone": "0934-567-890",
+    "website": "thid.com",
+    "company": {
+      "name": "Công ty TNHH GHI",
+      "catchPhrase": "Chất lượng hàng đầu",
+      "bs": "phân phối sản phẩm"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Nguyễn Thị E",
+    "username": "thie",
+    "email": "thie@example.com",
+    "address": {
+      "street": "654 Đường Lê Văn Sỹ",
+      "suite": "Phòng 303",
+      "city": "Cần Thơ",
+      "zipcode": "900000",
+      "geo": {
+        "lat": "10.0452",
+        "lng": "105.7460"
+      }
+    },
+    "phone": "0123-987-654",
+    "website": "thie.com",
+    "company": {
+      "name": "Công ty Cổ phần JKL",
+      "catchPhrase": "Đem lại giá trị cho khách hàng",
+      "bs": "tư vấn đầu tư"
+    }
+  }
+]

@@ -1,0 +1,45 @@
+{
+    "data":
+    [
+        {
+            "id": 1,
+            "name": "Áo Thun",
+            "img": "aothun.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Áo Sơ mi",
+            "img": "aosomi.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Áo Tanktop",
+            "img": "tanktop.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Áo Polo",
+            "img": "polo.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Áo Khoác",
+            "img": "aokhoac.jpg"
+        },
+        {
+            "id": 6,
+            "name": "Áo Dài",
+            "img": "aodai.jpg"
+        },
+        {
+            "id": 7,
+            "name": "Áo Len",
+            "img": "aolen.jpg"
+        },
+        {
+            "id": 8,
+            "name": "Áo Nỉ Sweatshirt",
+            "img": "aoni.jpg"
+        }
+    ]
+}

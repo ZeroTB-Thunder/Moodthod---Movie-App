@@ -1,0 +1,54 @@
+{
+    "data":
+    [    
+        {
+            "id": 1,
+            "name": "Áo Thun Nam Aristino Trattoria",
+            "price": 450000,
+            "img": "AristinoTrattoria.jpg",
+            "des": "Áo thun",
+            "catId": 1      
+        },
+        {
+            "id": 2,
+            "name": "Áo Thun T-shirt Nam Trắng Kẻ Aristino Trattoria",
+            "price": 420000,
+            "img": "trangkeAT.jpg",
+            "des": " thun",
+            "catId": 1 
+        },
+        {
+            "id": 3,
+            "name": "Áo Thun Tshirt Nam Aristino Cotton",
+            "price": 450000,
+            "img": "TshirtAristinoCotton.jpg",
+            "des": "Áo thun",
+            "catId": 1  
+        },
+        {
+            "id": 4,
+            "name": "Áo dài Nam Aristino AAD0020Z",
+            "price": 2600000,
+            "img": "aodaiNamAristinoAAD0020Z.jpg",
+            "des": "Áo dài",
+            "catId": 6
+        },
+        {
+            "id": 5,
+            "name": "Áo len Nam Aristino AWO001W2",
+            "price": 350000,
+            "img": "NamAristinoAWO001W2.jpg",
+            "des": "Áo Len",
+            "catId": 7
+        },
+        {
+            "id": 6,
+            "name": "Áo Ba Lỗ Tanktop Nam Aristino ATL015AS0",
+            "price": 2950000,
+            "img": "tanktop1.jpg",
+            "des": "Tanktop",
+            "catId": 3  
+        }
+
+    ]
+}
